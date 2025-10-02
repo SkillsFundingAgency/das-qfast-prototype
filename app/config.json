@@ -1,5 +1,5 @@
 {
-  "serviceName": "Service name goes here",
+  "serviceName": "Review qualifications for funding approval",
   "plugins": {
     "govuk-frontend": {
       "rebrand": true
