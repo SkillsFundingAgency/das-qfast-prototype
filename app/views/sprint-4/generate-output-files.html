@@ -1,0 +1,197 @@
+{% extends "layouts/main.html" %}
+
+{% set pageName="Download a record of all active and archived funding requests" %}
+
+{% block header %}
+
+<header class="dfe-header" role="banner">
+    <div class="govuk-width-container dfe-header__container">
+        <div class="dfe-header__logo">
+            <a class="dfe-header__link" href="https://gov.uk" aria-label="DfE homepage">
+                <img src="/assets/images/dfe-logo.png" class="dfe-logo" alt="Department for Education">
+                <img src="/assets/images/dfe-logo-alt.png" class="dfe-logo-hover" alt="Department for Education">
+            </a>
+        </div>
+        <div class="dfe-header__content" id="content-header">
+            <ul class="dfe-header__action-links">
+                <li>
+                    <a href="/" class="govuk-link govuk-link--inverse">Sign out</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<section aria-label="Service information" class="govuk-service-navigation" data-module="govuk-service-navigation">
+    <div class="govuk-width-container">
+        <div class="govuk-service-navigation__container">
+            <span class="govuk-service-navigation__service-name">
+                <a href="/" class="govuk-service-navigation__link">{{ serviceName }}</a>
+            </span>
+            <nav aria-label="Menu" class="govuk-service-navigation__wrapper">
+                <button type="button" class="govuk-service-navigation__toggle govuk-js-service-navigation-toggle" aria-controls="navigation" hidden>Menu</button>
+                <ul class="govuk-service-navigation__list" id="navigation">
+                    <li class="govuk-service-navigation__item govuk-service-navigation__item">
+                        <a class="govuk-service-navigation__link" href="review">Dashboard</a>
+                    </li>
+                    <li class="govuk-service-navigation__item">
+                        <a class="govuk-service-navigation__link" href="#">Import data</a>
+                    </li>
+                    <li class="govuk-service-navigation__item">
+                        <a class="govuk-service-navigation__link" href="#">Create a form</a>
+                    </li>
+                    <!-- <li class="govuk-service-navigation__item govuk-service-navigation__item--active">
+                        <a class="govuk-service-navigation__link" href="#">Generate output files</a>
+                    </li> -->
+                </ul>
+            </nav>
+        </div>
+    </div>
+</section>
+
+<div class="govuk-phase-banner">
+  <p class="govuk-phase-banner__content">
+    <strong class="govuk-tag govuk-phase-banner__content__tag">
+      Private Beta
+    </strong>
+    <span class="govuk-phase-banner__text">
+      This is a new service. Help us improve it and <a class="govuk-link" href="#">give your feedback (opens in new tab)</a>.
+    </span>
+  </p>
+</div>
+
+{% endblock %}
+
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <!-- <form method="post" action="generate-output-files"> -->
+
+    <form method="post" action="#">
+
+        <a href="javascript:window.history.back()" class="govuk-back-link">Back</a>
+        
+        <h1 class="govuk-heading-xl govuk-!-margin-bottom-5">
+        Download a record of all active and archived funding requests
+        </h1>
+
+        <div class="govuk-form-group">
+            <fieldset class="govuk-fieldset" aria-describedby="publication-date-hint">
+                <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
+                <h1 class="govuk-fieldset__heading">
+                    Is the publication date today’s date?
+                </h1>
+                </legend>
+
+                <div class="govuk-radios" data-module="govuk-radios">
+                <div class="govuk-radios__item">
+                    <input class="govuk-radios__input" id="publication-date" name="publication-date" type="radio" value="email">
+                    <label class="govuk-label govuk-radios__label" for="publication-date">
+                    Yes, the publication date is 7 November 2025
+                    </label>
+                </div>
+                <div class="govuk-radios__item">
+                    <input class="govuk-radios__input" id="publication-date-2" name="publication-date" type="radio" value="phone" data-aria-controls="conditional-publication-date-2">
+                    <label class="govuk-label govuk-radios__label" for="publication-date-2">
+                    No, the publication date is different
+                    </label>
+                </div>
+                <div class="govuk-radios__conditional govuk-radios__conditional--hidden" id="conditional-publication-date-2">
+                    <div class="govuk-form-group">
+
+                    <div class="govuk-form-group">
+                        <fieldset class="govuk-fieldset" role="group" aria-describedby="publication-date-hint">
+
+                            <label class="govuk-label" for="publication-date-no">
+                                Publication date
+                            </label>
+
+                            <div id="publication-date-hint" class="govuk-hint">
+                            For example, 27 3 2007
+                            </div>
+                            <div class="govuk-date-input" id="publication-date-no">
+                            <div class="govuk-date-input__item">
+                                <div class="govuk-form-group">
+                                <label class="govuk-label govuk-date-input__label" for="publication-date-day">
+                                    Day
+                                </label>
+                                <input class="govuk-input govuk-date-input__input govuk-input--width-2" id="publication-date-day" name="publication-date-day" type="text" inputmode="numeric">
+                                </div>
+                            </div>
+                            <div class="govuk-date-input__item">
+                                <div class="govuk-form-group">
+                                <label class="govuk-label govuk-date-input__label" for="publication-date-month">
+                                    Month
+                                </label>
+                                <input class="govuk-input govuk-date-input__input govuk-input--width-2" id="publication-date-month" name="publication-date-month" type="text" inputmode="numeric">
+                                </div>
+                            </div>
+                            <div class="govuk-date-input__item">
+                                <div class="govuk-form-group">
+                                <label class="govuk-label govuk-date-input__label" for="publication-date-year">
+                                    Year
+                                </label>
+                                <input class="govuk-input govuk-date-input__input govuk-input--width-4" id="publication-date-year" name="publication-date-year" type="text" inputmode="numeric">
+                                </div>
+                            </div>
+                            </div>
+                        </fieldset>
+                        </div>
+                </div>
+                
+                </div>
+            </fieldset>
+            </div>
+
+        <p class="govuk-body">This will export two CSV files to your device.</p>
+
+        <button type="submit" class="govuk-button" data-module="govuk-button">
+            Download files
+        </button>
+
+        </form>
+
+        <!-- <h2 class="govuk-heading-l govuk-!-margin-top-7">
+            Download history
+        </h2> -->
+
+        <table class="govuk-table">
+            <caption class="govuk-table__caption govuk-table__caption--l govuk-!-margin-top-7">Download history</caption>
+            <thead class="govuk-table__head">
+                <tr class="govuk-table__row">
+                <th scope="col" class="govuk-table__header">User</th>
+                <th scope="col" class="govuk-table__header govuk-table__header--numeric">Download date</th>
+                <th scope="col" class="govuk-table__header govuk-table__header--numeric">Publication date</th>
+                </tr>
+            </thead>
+            <tbody class="govuk-table__body">
+                <tr class="govuk-table__row">
+                    <th scope="row" class="govuk-table__header">Joe Bloggs</th>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">15 October 2025</td>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">20 October 2025</td>
+                </tr>
+                <tr class="govuk-table__row">
+                    <th scope="row" class="govuk-table__header">Adam Smith</th>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">10 October 2025</td>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">10 October 2025</td>
+                </tr>
+                <tr class="govuk-table__row">
+                    <th scope="row" class="govuk-table__header">Richard Phillips</th>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">28 September 2025</td>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">5 October 2025</td>
+                </tr>
+                <tr class="govuk-table__row">
+                    <th scope="row" class="govuk-table__header">Sarah Scott</th>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">26 September 2025</td>
+                    <td class="govuk-table__cell govuk-table__cell--numeric">26 September 2025</td>
+                </tr>
+            </tbody>
+        </table>
+   
+  </div>
+</div>
+
+{% endblock %}

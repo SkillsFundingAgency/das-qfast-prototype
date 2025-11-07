@@ -1,0 +1,147 @@
+{% extends "layouts/main.html" %}
+
+{% set pageName="What do you want to do?" %}
+
+{% block header %}
+
+<header class="dfe-header" role="banner">
+    <div class="govuk-width-container dfe-header__container">
+        <div class="dfe-header__logo">
+            <a class="dfe-header__link" href="https://gov.uk" aria-label="DfE homepage">
+                <img src="/assets/images/dfe-logo.png" class="dfe-logo" alt="Department for Education">
+                <img src="/assets/images/dfe-logo-alt.png" class="dfe-logo-hover" alt="Department for Education">
+            </a>
+        </div>
+        <div class="dfe-header__content" id="content-header">
+            <ul class="dfe-header__action-links">
+                <li>
+                    <a href="/" class="govuk-link govuk-link--inverse">Sign out</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<section aria-label="Service information" class="govuk-service-navigation" data-module="govuk-service-navigation">
+    <div class="govuk-width-container">
+        <div class="govuk-service-navigation__container">
+            <span class="govuk-service-navigation__service-name">
+                <a href="/" class="govuk-service-navigation__link">{{ serviceName }}</a>
+            </span>
+            <nav aria-label="Menu" class="govuk-service-navigation__wrapper">
+                <button type="button" class="govuk-service-navigation__toggle govuk-js-service-navigation-toggle" aria-controls="navigation" hidden>Menu</button>
+                <ul class="govuk-service-navigation__list" id="navigation">
+                    <li class="govuk-service-navigation__item govuk-service-navigation__item--active">
+                        <a class="govuk-service-navigation__link" href="#">Dashboard</a>
+                    </li>
+                    <li class="govuk-service-navigation__item">
+                        <a class="govuk-service-navigation__link" href="#">Import data</a>
+                    </li>
+                    <li class="govuk-service-navigation__item">
+                        <a class="govuk-service-navigation__link" href="#">Create a form</a>
+                    </li>
+                    <!-- <li class="govuk-service-navigation__item">
+                        <a class="govuk-service-navigation__link" href="generate-output-files">Generate output files</a>
+                    </li> -->
+                </ul>
+            </nav>
+        </div>
+    </div>
+</section>
+
+<div class="govuk-phase-banner">
+  <p class="govuk-phase-banner__content">
+    <strong class="govuk-tag govuk-phase-banner__content__tag">
+      Private Beta
+    </strong>
+    <span class="govuk-phase-banner__text">
+      This is a new service. Help us improve it and <a class="govuk-link" href="#">give your feedback (opens in new tab)</a>.
+    </span>
+  </p>
+</div>
+
+{% endblock %}
+
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <form method="post" action="generate-output-files">
+    
+    <h1 class="govuk-heading-xl">
+      What do you want to do?
+      <span class="govuk-caption-l">Choose from the options what you would like to do.</span>
+    </h1>
+    <div class="govuk-form-group">
+        <div class="govuk-radios" data-module="govuk-radios">
+            <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="reviewApplications" name="whatDoYouWantToDo" type="radio" value="reviewApplications" aria-describedby="reviewApplications-item-hint">
+                <label class="govuk-label govuk-radios__label" for="signIn">
+                    Review applications submitted by Awarding Organisations
+                </label>
+                <!-- <div id="signIn-item-hint" class="govuk-hint govuk-radios__hint">
+                    Review funding applications submitted by AOs
+                </div> -->
+            </div>
+            <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="reviewQualifications" name="whatDoYouWantToDo" type="radio" value="reviewQualifications" aria-describedby="reviewQualifications-item-hint">
+                <label class="govuk-label govuk-radios__label" for="reviewQualifications">
+                    Review newly regulated qualications
+                </label>
+                <!-- <div id="signIn-2-item-hint" class="govuk-hint govuk-radios__hint">
+                    Review newly regulated qualifications for this cycle.
+                </div> -->
+            </div>
+            <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="reviewChangedQualifications" name="whatDoYouWantToDo" type="radio" value="reviewChangedQualifications" aria-describedby="reviewChangedQualifications-item-hint">
+                <label class="govuk-label govuk-radios__label" for="reviewChangedQualifications">
+                    Review regulated qualifications with changes
+                </label>
+                <!-- <div id="signIn-2-item-hint" class="govuk-hint govuk-radios__hint">
+                    Review regulated qualifications with changes for this cycle.
+                </div> -->
+            </div>
+            <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="importData" name="whatDoYouWantToDo" type="radio" value="importData" aria-describedby="importData-item-hint">
+                <label class="govuk-label govuk-radios__label" for="importData">
+                    Import data from funded or regulated qualifications
+                </label>
+                <!-- <div id="signIn-2-item-hint" class="govuk-hint govuk-radios__hint">
+                    Import data from funded qualifications or regulated qualifications.
+                </div> -->
+            </div>
+            <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="createAForm" name="whatDoYouWantToDo" type="radio" value="createAForm">
+                <label class="govuk-label govuk-radios__label" for="createAForm">
+                    Create a form for an Awarding Organisation to apply for qualification funding
+                </label>
+                <!-- <div id="signIn-2-item-hint" class="govuk-hint govuk-radios__hint">
+                    Create a form for AOs to submit their applications for qualification funding.
+                </div> -->
+            </div>
+            <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="downloadFundingRequests" name="whatDoYouWantToDo" type="radio" value="downloadFundingRequests">
+                <label class="govuk-label govuk-radios__label" for="downloadFundingRequests">
+                    Download a record of all active and archived funding requests
+                </label>
+                <!-- <div id="signIn-2-item-hint" class="govuk-hint govuk-radios__hint">
+                   This will export two CSV files to your device.
+                </div> -->
+            </div>
+        </div>
+
+        
+    </div>
+    <button type="submit" class="govuk-button" data-module="govuk-button">
+        Continue
+    </button>
+
+    </form>
+   
+
+  </div>
+</div>
+
+{% endblock %}
