@@ -81,16 +81,16 @@
         <div class="govuk-form-group">
             <fieldset class="govuk-fieldset" aria-describedby="publication-date-hint">
                 <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
-                <h1 class="govuk-fieldset__heading">
-                    Is the publication date today’s date?
-                </h1>
+                <h2 class="govuk-fieldset__heading">
+                    Do you want to use today’s date as the publication date?
+                </h2>
                 </legend>
 
                 <div class="govuk-radios" data-module="govuk-radios">
                 <div class="govuk-radios__item">
                     <input class="govuk-radios__input" id="publication-date" name="publication-date" type="radio" value="email">
                     <label class="govuk-label govuk-radios__label" for="publication-date">
-                    Yes, the publication date is 7 November 2025
+                    Yes, use 11 November 2025
                     </label>
                 </div>
                 <div class="govuk-radios__item">
@@ -106,11 +106,10 @@
                         <fieldset class="govuk-fieldset" role="group" aria-describedby="publication-date-hint">
 
                             <label class="govuk-label" for="publication-date-no">
-                                Publication date
+                                Publication date (must be today or in the future)
                             </label>
-
-                            <div id="publication-date-hint" class="govuk-hint">
-                            For example, 27 3 2007
+                            <!-- <p class="govuk-body">Publication date must be today or a future date.</p> -->
+                            <div id="publication-date-hint" class="govuk-hint">For example, 27 3 2007
                             </div>
                             <div class="govuk-date-input" id="publication-date-no">
                             <div class="govuk-date-input__item">
